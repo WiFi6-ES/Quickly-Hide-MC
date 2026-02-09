@@ -1,0 +1,16 @@
+{
+    "title": "MC Hider",
+    "current_hotkey": "Current hotkey: ",
+    "button_modify": "Change Hotkey",
+    "setting_prompt": "Press keys, Enter to confirm, Esc to cancel",
+    "cancelled": "Cancelled",
+    "saved": "Hotkey updated!",
+    "need_key": "Please press at least one key!",
+    "default_help": "Default: Ctrl+Alt+Shift+Esc (press again to restore)",
+    "guide": "Click button or box to start, Enter to confirm, Esc to cancel.",
+    "wait_keys": "Waiting for keys...",
+    "setting_prefix": "Setting: ",
+    "current_prefix": "Current: ",
+    "lang_label": "EN",
+    "lang_switched": "Language switched to English"
+}

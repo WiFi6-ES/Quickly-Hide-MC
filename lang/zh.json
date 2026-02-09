@@ -1,0 +1,16 @@
+{
+    "title": "MC 隐藏工具",
+    "current_hotkey": "当前快捷键: ",
+    "button_modify": "修改快捷键",
+    "setting_prompt": "按下新的组合键，按 Enter 确认，Esc 取消",
+    "cancelled": "已取消修改",
+    "saved": "快捷键修改成功！",
+    "need_key": "请先按下至少一个键！",
+    "default_help": "默认: Ctrl+Alt+Shift+Esc（隐藏后再次按快捷键恢复）",
+    "guide": "单击按钮或输入框开始设置，按 Enter 确认，Esc 取消。",
+    "wait_keys": "等待按键...",
+    "setting_prefix": "正在设置: ",
+    "current_prefix": "当前: ",
+    "lang_label": "中文",
+    "lang_switched": "语言已切换为中文"
+}
